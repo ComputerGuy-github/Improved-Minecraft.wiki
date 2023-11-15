@@ -11,5 +11,5 @@
 7. Fabric API
 
 ## Forge
-1.Just Enough Items Forge Version
+1. Just Enough Items Forge Version
 2. Optifine Forge Version
